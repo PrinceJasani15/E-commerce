@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopSphere - Modern E-Commerce UI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+  </head>
+  <body>
+    <!-- Sticky Header / Navbar -->
+    <header class="site-header">
+      <nav class="navbar container">
+        <a href="#" class="brand-logo">ShopSphere</a>
+
+        <form class="search-wrap" action="#" method="get">
+        <input
+            type="text"
+            class="search-input"
+            id="searchInput"
+            placeholder="Search products..."/>
+            <button class="search-btn" type="submit">Search</button>
+        </form>
+
+        <div class="nav-actions">
+          <a href="#" class="nav-link">Home</a>
+          <a href="#" class="nav-link">About Us</a>
+          <a href="#" class="nav-link">Blog</a>
+          <a href="#" class="nav-link">Return & Order</a>
+          <a href="Add-to-cart.html" class="cart-btn" aria-label="Cart">🛒 Cart</a>
+          <a href="Loginpage.html" class="login-btn">Login</a>
+          <button id="themeToggle" class="theme-toggle" title="Toggle dark/light mode">🌙</button>
+          <div class="lang-switcher">
+  <img src="https://flagcdn.com/w20/in.png" id="selectedFlag">
+
+  <select id="languageSelect">
+    <option value="en">English</option>
+    <option value="hi">Hindi</option>
+    <option value="gu">Gujarati</option>
+  </select>
+</div>
+
+<!-- Hidden Google Translate -->
+<div id="google_translate_element" style="display:none;"></div>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content container">
+          <p class="hero-tag">Big Savings Festival</p>
+          <h1>Upgrade Your Lifestyle With Smart Deals</h1>
+          <p>
+            Discover handpicked tech, fashion and home essentials inspired by
+            your favorite marketplaces.
+          </p>
+          <a href="#" class="hero-cta">Shop Now</a>
+        </div>
+      </section>
+
+      <!-- Category Section -->
+      <section class="section container">
+        <div class="section-head">
+          <h2>Top Categories</h2>
+          <a href="#" class="section-link">View All</a>
+        </div>
+        <div class="category-grid">
+          <a href="electronic.html" class="category-card">
+            <img
+              src="https://images.unsplash.com/photo-1498049794561-7780e7231661?auto=format&fit=crop&w=400&q=80"
+              alt="Electronics"
+            />
+            <span>Electronics</span>
+          </a>
+          <a href="#" class="category-card">
+            <img
+              src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=400&q=80"
+              alt="Fashion"
+            />
+            <span>Fashion</span>
+          </a>
+          <a href="#" class="category-card">
+            <img
+              src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=400&q=80"
+              alt="Home"
+            />
+            <span>Home & Kitchen</span>
+          </a>
+          <a href="#" class="category-card">
+            <img
+              src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=400&q=80"
+              alt="Beauty"
+            />
+            <span>Beauty</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Product Grid Section -->
+      <section class="section container">
+        <div class="section-head">
+          <h2>Trending Products</h2>
+          <a href="#" class="section-link">See More</a>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <span class="discount-badge">-28%</span>
+            <div class="product-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&w=700&q=80"
+                alt="Smart Watch"
+              />
+            </div>
+            <div class="product-info">
+              <h3>SmartFit Pro Watch</h3>
+              <p class="price">$129.00</p>
+              <div class="btn-group">
+              <a href="#" class="add-cart-btn">Buy</a>
+              <a href="#" class="add-cart-btn">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <span class="discount-badge">-35%</span>
+            <div class="product-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1484704849700-f032a568e944?auto=format&fit=crop&w=700&q=80"
+                alt="Wireless Headphones"
+              />
+            </div>
+            <div class="product-info">
+              <h3>AirPulse Headphones</h3>
+              <p class="price">$89.00</p>
+              <div class="btn-group">
+              <a href="#" class="add-cart-btn">Buy</a>
+              <a href="#" class="add-cart-btn">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <span class="discount-badge">-18%</span>
+            <div class="product-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=700&q=80"
+                alt="Instant Camera"
+              />
+            </div>
+            <div class="product-info">
+              <h3>SnapShot Instant Camera</h3>
+              <p class="price">$149.00</p>
+              <div class="btn-group">
+              <a href="#" class="add-cart-btn">Buy</a>
+              <a href="#" class="add-cart-btn">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <span class="discount-badge">-42%</span>
+            <div class="product-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=700&q=80"
+                alt="Bluetooth Speaker"
+              />
+            </div>
+            <div class="product-info">
+              <h3>BeatBox Mini Speaker</h3>
+              <p class="price">$49.00</p>
+              <div class="btn-group">
+              <a href="#" class="add-cart-btn">Buy</a>
+              <a href="#" class="add-cart-btn">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <span class="discount-badge">-31%</span>
+            <div class="product-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=80"
+                alt="Classic Wrist Watch"
+              />
+            </div>
+            <div class="product-info">
+              <h3>Urban Classic Watch</h3>
+              <p class="price">$79.00</p>
+              <div class="btn-group">
+              <a href="#" class="add-cart-btn">Buy</a>
+              <a href="#" class="add-cart-btn">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <span class="discount-badge">-22%</span>
+            <div class="product-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=80"
+                alt="Premium T-Shirt"
+              />
+            </div>
+            <div class="product-info">
+              <h3>Comfort Fit T-Shirt</h3>
+              <p class="price">$29.00</p>
+              <div class="btn-group">
+              <a href="#" class="add-cart-btn">Buy</a>
+              <a href="#" class="add-cart-btn">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <span class="discount-badge">-26%</span>
+            <div class="product-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1556228578-8c89e6adf883?auto=format&fit=crop&w=700&q=80"
+                alt="Skin Care Set"
+              />
+            </div>
+            <div class="product-info">
+              <h3>GlowUp Skin Care Kit</h3>
+              <p class="price">$59.00</p>
+              <div class="btn-group">
+              <a href="#" class="add-cart-btn">Buy</a>
+              <a href="#" class="add-cart-btn">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <span class="discount-badge">-19%</span>
+            <div class="product-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=700&q=80"
+                alt="Coffee Maker"
+              />
+            </div>
+            <div class="product-info">
+              <h3>HomeBrew Coffee Maker</h3>
+              <p class="price">$99.00</p>
+              <div class="btn-group">
+                <a href="#" class="add-cart-btn">Buy</a>
+                <a href="#" class="add-cart-btn">Add to Cart</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Offer Banner -->
+      <section class="offer-banner">
+        <div class="container offer-content">
+          <h2>Super Weekend Offer: Up to 60% Off + Free Delivery</h2>
+          <p>Shop now and unlock exclusive bank cashback deals.</p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <h4>ShopSphere</h4>
+          <p>
+            Your one-stop destination for trusted products, daily deals and
+            easy shopping.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Get to Know Us</h4>
+          <a href="#">About Us</a>
+          <a href="#">Careers</a>
+          <a href="#">Press</a>
+          <a href="#">Blog</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Help</h4>
+          <a href="#">Payments</a>
+          <a href="#">Shipping</a>
+          <a href="#">Returns</a>
+          <a href="#">Support</a>
+        </div>
+
+        <div class="footer-col">
+          <h4>Policy</h4>
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Security</a>
+          <a href="#">Sitemap</a>
+        </div>
+        <div class="footer-col install">
+          <h4>Install App</h4>
+          <p>From App Store or Google Play</p>
+          <div class="install-row">
+            <img src="img/pay/app.jpg" alt="App Store" />
+            <img src="img/pay/play.jpg" alt="Google Play" />
+          </div>
+          <p>Secured Payment Gateways</p>
+          <img class="payment-logos" src="img/pay/pay.png" alt="Payment Gateways" />
+        </div>
+      </div>
+      <p class="copyright">© 2026 ShopSphere. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
